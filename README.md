@@ -13,7 +13,7 @@
 
 ## 📢 News
 
-- **[Oct 2026]** Our paper on tiny object detection in aerial images is under review at *Scientific Reports*!
+- **[Oct 2026]** Our paper on tiny object detection in aerial images is under review at *Journal of Computational Design and Engineering* (JCDE)!
 - **[Sep 2026]** Made the **LG Aimers 9th cohort final** (96 of 3,393 participants) and finished 18th of 33 teams there. We were 29th of 1,090 teams in the online round.
 - **[Mar 2026]** YOLO-Dos is out in the Journal of IKEEE.
 - **[Aug 2025]** Our ViT deepfake detection paper is out in the Journal of Digital Forensics.
@@ -68,7 +68,7 @@
 
 **Journal (under review)**
 
-- **Kiwon Eom**<sup>†</sup>, Cheoneum Park<sup>†</sup>, Eunkyung Kim, and Haneol Jang. "Tiny Object Detection in Aerial Images." *Scientific Reports* (SCIE, IF 4.9, Top JCR 14.6%), 2026. Under review.
+- **Kiwon Eom**<sup>†</sup>, Cheoneum Park<sup>†</sup>, Eunkyung Kim, and Haneol Jang. "Tiny Object Detection in Aerial Images." *Journal of Computational Design and Engineering* (SCIE), 2026. Under review.
 - Gyeom Kim, **Kiwon Eom**, and Haneol Jang. "Improving Tiny Object Detection via High-Resolution Feature Refinement." *Journal of IKEEE*, 2026. Under review.
 
 ## 🚀 Projects

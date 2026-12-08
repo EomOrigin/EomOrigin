@@ -13,7 +13,7 @@
 
 ## 📢 소식
 
-- **[2026.10]** 항공 영상 극소 객체 탐지 논문, *Scientific Reports*(SCIE) 투고 및 심사 중
+- **[2026.10]** 항공 영상 극소 객체 탐지 논문, *Journal of Computational Design and Engineering*(JCDE, SCIE) 투고 및 심사 중
 - **[2026.09]** **LG Aimers 9기 해커톤 결선 진출**(3,393명 중 96명) 및 결선 18위(33팀 중) 달성, 온라인 예선 29위(1,090팀 중, 상위 3%)
 - **[2026.03]** YOLO-Dos, 한국전기전자학회 *전기전자학회논문지*(KCI) 게재
 - **[2025.08]** ViT 딥페이크 탐지 논문, 한국디지털포렌식학회 *디지털포렌식연구*(KCI) 게재
@@ -68,7 +68,7 @@
 
 **학술지 (심사 중)**
 
-- **엄기원**<sup>†</sup>, 박천음<sup>†</sup>, 김은경, 장한얼. "Tiny Object Detection in Aerial Images." *Scientific Reports* (SCIE, IF 4.9, Top JCR 14.6%), 2026. 심사 중.
+- **엄기원**<sup>†</sup>, 박천음<sup>†</sup>, 김은경, 장한얼. "Tiny Object Detection in Aerial Images." *Journal of Computational Design and Engineering* (SCIE), 2026. 심사 중.
 - 김겸, **엄기원**, 장한얼. "Improving Tiny Object Detection via High-Resolution Feature Refinement." *전기전자학회논문지*, 2026. 심사 중.
 
 ## 🚀 프로젝트

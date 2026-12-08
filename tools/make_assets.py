@@ -94,12 +94,12 @@ LINE = {
     'en': [
         ('2025', 'FACE FORENSICS', 'ViT deepfake detection\nwith facial region weights', 'J. Digital Forensics · first author'),
         ('2026', 'SAR', 'YOLO-Dos: speckle\nsuppression for SAR\nship detection', 'J. IKEEE · first author'),
-        ('2026', 'AERIAL', 'Tiny object detection\nin aerial images', 'Sci. Rep. (under review) · co-first author'),
+        ('2026', 'AERIAL', 'Tiny object detection\nin aerial images', 'JCDE (under review) · co-first author'),
     ],
     'ko': [
         ('2025', '얼굴 위변조 탐지', '눈·코·입 영역 가중치를 쓰는\nViT 딥페이크 탐지', '디지털포렌식연구 · 제1저자'),
         ('2026', 'SAR 영상', 'YOLO-Dos: 스펙클 억제로\nSAR 선박 탐지 개선', '전기전자학회논문지 · 제1저자'),
-        ('2026', '항공 영상', '항공 영상\n극소 객체 탐지', 'Sci. Rep. (심사 중) · 공동 제1저자'),
+        ('2026', '항공 영상', '항공 영상\n극소 객체 탐지', 'JCDE (심사 중) · 공동 제1저자'),
     ],
 }
 
